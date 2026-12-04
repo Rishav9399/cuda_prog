@@ -1,0 +1,38 @@
+# CUDA build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.cubin
+*.fatbin
+*.ptx
+
+# Profiling output
+*.nsys-rep
+*.ncu-rep
+
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+
+# CUDA generated files
+*.cubin
+*.ptx
+*.fatbin
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
