@@ -24,7 +24,7 @@ int main() {
     // 5. We would execute our GPU Kernel here.
     // We bhave not executed it yet.
 
-    // 3. We should copy tyhe computed result back here.
+    // 3. We should copy the computed result back here.
     // We have not yet.
 
     printf("Data copied to GPU successfully!\n");
