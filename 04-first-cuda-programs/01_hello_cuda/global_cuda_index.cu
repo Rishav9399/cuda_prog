@@ -18,5 +18,12 @@ int main() {
 
     cudaDeviceSynchronize();
 
+    // Check for errors during kernel launch or execution
+    cudaError_t err = cudaDeviceSynchronize();
+
+    if (err != cudaSuccess) {
+        printf("CUDA Error: %s\n", cudaGetErrorString(err));
+    }
+
     return 0;
 }
